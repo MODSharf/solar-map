@@ -1,0 +1,85 @@
+Mastr_ID,Project_Name,Operator_Name,Commissioning_Date,Capacity_MW,Gross_Capacity_kW,State,District,Municipality,Municipality_ID,Postal_Code,Street,Latitude,Longitude,Parcel_ID,Is_Location_Anonymized
+SEE903048865665,PV-Anlage Grüner Weg,PV-Anlage Grüner Weg GbR,2012-03-30,1.2668,1617.84,Nordrhein-Westfalen,Höxter,Beverungen,5762008,37688,,51.671272,9.381222,"Flur 8, Flurstück 778
+",True
+SEE932933735547,Solarpark,natürliche Person (ABR965064188821),2012-05-25,1.5318,1531.8,Nordrhein-Westfalen,Höxter,Marienmünster,5762016,37696,,51.804845,9.199178,Flur 4 Flurstück 43,True
+SEE950743826699,SP Möhnesee II,Solarpark Möhnesee GmbH ＆ Co. KG,2016-12-29,3.30096,3300.96,Nordrhein-Westfalen,Soest,Möhnesee,5974032,59519,,51.516656,8.118403,"18 1,61,62",True
+SEE944427449144,Rüthener Bürgerenergie eG,Rüthener Bürgerenergie eG,2013-01-29,1.5485,1548.5,Nordrhein-Westfalen,Paderborn,Rüthen,5774016,59602,,51.29,8.26,"Flur12: 155,183,186,187,188. Flur21: 603,99,103,743,744",True
+SEE915865863229,Sonnengarten,Windenergie Lindchen GmbH ＆ Co.KG,2010-12-27,1.463828,1626.475,Nordrhein-Westfalen,Kleve,Uedem,5154024,47589,,51.70027,6.237957,"7 263, 264, 269,270 ",True
+SEE941009320808,Solarpark Tietelsen,Solarpark Tietelsen,2012-09-25,4.0,4421.76,Nordrhein-Westfalen,Höxter,Beverungen,5762008,37688,,51.658454,9.261836,Flur 1 Flurstück 120,True
+SEE924303669538,Tagebau Hambach,Energiepartner Kerpen GmbH,2012-11-19,2.0544,2054.4,Nordrhein-Westfalen,Düren,Kerpen,5358040,50170,,50.863979,6.573401,"Flur20: 006, 009. Flur21",True
+SEE922050234689,Camp Astrid,Trianel Solarpark Südwestpfalz GmbH ＆ Co. KG,2011-12-29,2.5905,3528.0,Nordrhein-Westfalen,Städteregion Aachen,Stolberg,5334032,52222,,50.803778,6.211747,"Flurstücke: 123, 143",True
+SEE913649282815,Horstmar 1.3,ENERPARC Solar Invest 135 GmbH,2020-05-27,3.432,3963.96,Nordrhein-Westfalen,Steinfurt,Horstmar,5566024,48612,,52.09569,7.275924,Flur15: 73.,True
+SEE912895380115,Horstmar 1.2,ENERPARC Solar Invest 57 GmbH,2019-10-30,1.452,1643.95,Nordrhein-Westfalen,Steinfurt,Horstmar,5566024,48612,,52.095726,7.272478,Flur15: 73.,True
+SEE905742508114,Solarpark Billerbeck-Hamern GmbH ＆ Co. KG,Solarpark Billerbeck-Hamern GmbH ＆ Co. KG,2011-12-23,2.52,2802.14,Nordrhein-Westfalen,Coesfeld,Billerbeck,5558008,48727,,51.988491,7.256936,"Flur 40 Flurstück: 14,16,17,130,131",True
+SEE953714355976,Energiepark Herste 1,Energiepark Herste,2011-12-08,1.067,1164.15,Nordrhein-Westfalen,Höxter,Bad Driburg,5762004,33014,,51.717982,9.069521,Flur 6 Flurstücke 520+522+517+525+521+519,True
+SEE900016194895,PV Anlage Herste 2,Bad Driburg Solar GmbH ＆ Co. KG,2011-12-30,1.79655,1796.55,Nordrhein-Westfalen,Höxter,Bad Driburg,5762004,33014,,51.718912,9.073016,Flur6: 417,True
+SEE939250032113,PJP-20,SPG Goch GbR,2012-03-30,1.0611,1179.0,Nordrhein-Westfalen,Kleve,Goch,5154004,47574,,51.694504,6.142691,25 7879,True
+SEE909636738304,Lokisa Solar Rheinbach 1,Lokisa Solar Rheinbach 1 GmbH,2012-03-28,1.84509,1845.09,Nordrhein-Westfalen,Rhein-Sieg-Kreis,Rheinbach,5382048,53359,,50.637238,6.955878,"6: 237, 22, 23, 24",True
+SEE936758029690,DV Deponie Dörentrup I,Photovoltaik Deponie Dörentrup GmbH ＆ Co. KG,2011-11-04,1.98,2162.16,Nordrhein-Westfalen,Lippe,Dörentrup,5766024,32694,,52.038679,8.994552,Flur12:26,True
+SEE953165317684,PV Deponie Dörentrup II.2,Photovoltaik Deponie Dörentrup GmbH ＆ Co. KG,2013-05-31,1.32,1421.515,Nordrhein-Westfalen,Lippe,Dörentrup,5766024,32694,,52.037566,8.993661,Flur15;Flurstück137,True
+SEE936649422302,Freiflächenanlage,Contessa GmbH ＆ Co. KG,2012-06-30,2.772,2972.1,Nordrhein-Westfalen,Paderborn,Paderborn,5774032,33106,,51.683792,8.73535,"Flur 49, Flurstücke 393, 394",True
+SEE973710510629,PVA Inden,RWE Battery Solutions GmbH,2022-11-03,8.0,14400.0,Nordrhein-Westfalen,Düren,Inden,5358020,52459,,50.877468,6.366094,"Altdorf:
+Flur1: u.a. 10, 103. (29 Stck.)
+Flur9: u.a. 411, 470. (5)
+Flur10: u.a. 118, 119. (48)
+Flur 11: u.a. 10, 13, 14. (46)
+Flur12: u.a. 10/1, 100. (15)
+
+Schophoven:
+Flur11: 1, 2.
+Flur13: u.a. 12, 14/1. (25)
+Flur14: u.a. 24/1, 25 (8)
+",True
+SEE919594990133,ABO Wind PV Euskirchen,ABO Wind Solarpark 2 GmbH ＆ Co. KG,2024-03-07,9.152,10526.0,Nordrhein-Westfalen,Euskirchen,Euskirchen,5366016,53881,,50.697213,6.815017,"Flur 3: 3, 4, 5, 6, 8, 10, 11, 88, 89",True
+SEE955934976986,PVA Garzweiler,RWE Battery Solutions GmbH,2023-03-29,12.0,19380.0,Nordrhein-Westfalen,Rhein-Erft-Kreis,Bedburg,5362004,50181,,51.051928,6.528732,Königshoven: Flur 7: 219; 220; 226. Flur 8: 103; 115; 135; 138; 202; 234; 236; 250; 251; 252; 253; 254; 256; 257; 259; 260; 261; 262; 263; 264; 266. Flur 9: 289; 344. Kaster: Flur 24: 9.  ,True
+SEE929284909895,PVA Jackerath,RWE Battery Solutions GmbH,2023-07-05,8.0,12150.0,Nordrhein-Westfalen,Rhein-Kreis Neuss,Bedburg,5162008,50181,,51.038155,6.486714,"Hinweis! - (50181 Bedburg ist dem Rhein-Erft Kreis zuzuordnen und gehört nicht wie hier automatisch ausgefüllt zum Rhein-Kreis Neuss)
+Flur 1: 38; 39; 40; 42; 79; 80; 99; 101; 103. Flur 2: 21; 34; 37. Flur 3: 76; 91; 108; 103/1.
+",True
+SEE978197479001,Solarpark Jülich Merscher Höhe,Rurenergie GmbH,2022-07-29,8.4,9200.0,Nordrhein-Westfalen,Düren,Jülich,5358024,52428,,50.949282,6.363237,Flur 18: 144,True
+SEE999607741259,"PVA Rheinberg 1.979,5 kWp",PACE Photovoltaik 2 GmbH,2021-12-22,1.5,1989.0,Nordrhein-Westfalen,Duisburg,Rheinberg,5112000,47495,,51.536817,6.594007,Flur 18: 700,True
+SEE989203088315,PV Hambach I,RWE Neuland Erneuerbare Energien GmbH ＆ Co. KG,2023-12-21,8.4,12177.0,Nordrhein-Westfalen,Düren,Niederzier,5358008,52382,,50.925061,6.516946,Flur 11: 220/2. Flur 12: 067/4; 145; 152; 154,True
+SEE981959745023,4896kWp FFA Gescher HJ Projekt,SP Solar GmbH,2022-08-26,3.75,4899.6,Nordrhein-Westfalen,Borken,Gescher,5554016,48712,,51.938887,7.035965,"29, 229",True
+SEE989194417767,Düren 2.1,ENERPARC Solar Invest 87 GmbH,2022-09-20,7.74,8930.885,Nordrhein-Westfalen,Düren,Düren,5358008,52351,,50.770184,6.51457,Flur11: 106.,True
+SEE902340305831,Solarpark Veynau,Solarpark Veynau GmbH,2022-09-21,9.2,10000.0,Nordrhein-Westfalen,Euskirchen,Euskirchen,5366016,53881,,50.64396,6.728641,"Flur 16, Flurstück 133 (nach Flurbereinigung)
+Flur 12, Flurstück 19",True
+SEE938159408449,Düren 2.2,ENERPARC Solar Invest 87 GmbH,2022-11-30,5.805,6993.52,Nordrhein-Westfalen,Düren,Düren,5358008,52351,,50.770771,6.517923,Flur11: 106.,True
+SEE957949282588,Düren 2.3,ENERPARC Solar Invest 87 GmbH,2023-03-02,1.505,1794.24,Nordrhein-Westfalen,Düren,Düren,5358008,52351,,50.773038,6.514554,Flur11: 106.,True
+SEE997585451276,PV Beckum,Kollenbusch GmbH ＆ Co. KG,2023-03-13,2.5,2840.4,Nordrhein-Westfalen,Warendorf,Beckum,5570008,59269,,51.7633,8.0795,"Flur23: 20, 37, 38, 43, 45, 127, 136, 146",True
+SEE924136299896,PV-Anlage 2023,MeisterWerke Schulte GmbH,2023-09-25,1.75,2079.52,Nordrhein-Westfalen,Soest,Rüthen,5974036,59602,,51.503622,8.490939,"Flur1: 348, 235, 305",True
+SEE957735093442,PB PV 11,Wüseke Baustoffwerke GmbH,2023-05-03,1.625,1838.295,Nordrhein-Westfalen,Paderborn,Paderborn,5774032,33104,,51.764772,8.693153,Flur 9: 25; 118; 272; 273,True
+SEE934846863225,PV Bundesautobahn A 44 West M 6,Windpark Heubusch,2024-02-07,2.0,2120.0,Nordrhein-Westfalen,Hochsauerlandkreis,Marsberg,5958024,34431,,51.539269,8.835359,"Flur2: 428, 427",True
+SEE905831702294,ANGUS-1,ANGUS Chemie GmbH,2023-08-02,2.784,2988.9,Nordrhein-Westfalen,Steinfurt,Ibbenbüren,5566028,49479,,52.312941,7.622213,Flur 89: 32. Flur 90: 161,True
+SEE923655690085,PB PV 12,Wüseke Baustoffwerke GmbH,2025-03-26,3.975,4203.9,Nordrhein-Westfalen,Paderborn,Paderborn,5774032,33104,,51.767881,8.693317,Flur7: 084,True
+SEE931412065854,PVA Solarpark Erftstadt Gertrudenhof,RE Solarpark Erftstadt GmbH ＆ Co. KG,2025-01-31,13.2,16407.0,Nordrhein-Westfalen,Rhein-Erft-Kreis,Erftstadt,5362020,50374,,50.727566,6.784289,3:22,True
+SEE904956457980,ANGUS-2,ANGUS Chemie GmbH,2023-08-02,2.806,3013.5,Nordrhein-Westfalen,Steinfurt,Ibbenbüren,5566028,49479,,52.312575,7.624241,Flur 89: 32. Flur 90: 161,True
+SEE971465802945,PV Bundesautobahn A 44 Ost M7,Windpark Heubusch,2024-02-07,2.0,2000.0,Nordrhein-Westfalen,Hochsauerlandkreis,Marsberg,5958024,34431,,51.538882,8.837493,"Flur2:  Flurstück:427,428",True
+SEE964013753370,Agri PV Bedburg,RWE Wind Onshore & PV Deutschland GmbH,2023-12-21,2.8,3225.0,Nordrhein-Westfalen,Rhein-Erft-Kreis,Bedburg,5362004,50181,,51.037807,6.48904,"Flur 1 / Flurstück: 101, 40, 41, 428, 81, 82, 97, 98",True
+SEE942393001069,Driverspark III,Geseker Solar GbR,2024-07-15,1.98,2696.4,Nordrhein-Westfalen,Paderborn,Büren,5774016,33142,,51.595829,8.517919,Flur 7 Flurstück 1290 + 1291,True
+SEE972559000032,ABR966098019341,LHI GII3 PV Herringhausen 2659 GmbH ＆ Co.KG,2024-04-29,17.5,20237.0,Nordrhein-Westfalen,Soest,Lippstadt,5974028,59556,,51.650915,8.286021,"Flur 4; Flurstück 1044,1155,1156,833,36,749",True
+SEE945858833151,PVA Ennigerloh-Oelde_In der Hoest,LichtBlick Solarpark Ennigerloh-Oelde GmbH ＆ Co.KG,2025-05-10,10.15,11732.04,Nordrhein-Westfalen,Warendorf,Oelde,5570028,59302,,51.819097,8.080731,Flur 151: 58; Flur 13: 18; 19; 20; 23,True
+SEE950101189428,RWE Neuland I Solarpark,RWE Neuland Erneuerbare Energien GmbH ＆ Co. KG,2024-06-28,17.6,20008.04,Nordrhein-Westfalen,Rhein-Erft-Kreis,Elsdorf,5362016,50189,,50.922393,6.525157,Flur 35: 001,True
+SEE955515840583,Freiflächensolaranlage 1,Wind EV GmbH Co. KG,2024-10-28,1.26,1440.0,Nordrhein-Westfalen,Düren,Linnich,5358036,52441,,50.988958,6.267044,Flur 22 Nr. 93,True
+SEE987235001425,RWE Neuland 1 Erweiterung Solarpark,RWE Neuland Erneuerbare Energien GmbH ＆ Co. KG,2024-07-25,12.0,15243.8,Nordrhein-Westfalen,Düren,Niederzier,5358048,52382,,50.917763,6.516164,"Flur12: 147, 152, 156, 157, 158, 159, 160, 162, 163",True
+SEE909160128695,PVA Ensthof Teilfläche 1,BEE Solarpark Ensthof GmbH ＆ Co.KG,2024-06-28,5.494,7145.55,Nordrhein-Westfalen,Hochsauerlandkreis,Meschede,5958032,59872,,51.360324,8.237235,"Flur:1
+Flurstück:132, 149",True
+SEE988252903792,Solaranlage Titz,Solaranlage Titz GmbH ＆ Co. KG,2024-12-12,14.5,17194.68,Nordrhein-Westfalen,Düren,Titz,5358056,52445,,51.027,6.457,"Flur 50, Flurstück 175,176,177,178,179,180,181,182,183,184,185,186",True
+SEE967701981512,Solarpark Nieheim GmbH ＆ Co. KG_Himmighausen_Süd,Solarpark Nieheim GmbH ＆ Co. KG,2024-07-18,6.88,8202.0,Nordrhein-Westfalen,Höxter,Nieheim,5762028,33039,,51.813992,9.040637,Flur3:186,True
+SEE959250412920,Solarpark Nieheim GmbH ＆ Co. KG_Himmighausen_Nord,Solarpark Nieheim GmbH ＆ Co. KG,2024-07-18,2.924,3469.83,Nordrhein-Westfalen,Höxter,Nieheim,5762028,33039,,51.816029,9.042162,"Gemarkung Himmighausen Flur3:178.
+Gemarkung Oeynhausen Flur2:159.",True
+SEE953908835611,PV Bedburg,RWE Wind Onshore & PV Deutschland GmbH,2024-09-13,15.68,20004.6,Nordrhein-Westfalen,Rhein-Erft-Kreis,Bedburg,5362004,50181,,51.037609,6.492509,"Flur 1: 11;14; 40; 42; 82; 83; 101;102.
+Flur 2: 5; 9; 12; 14; 17; 18; 22; 23; 24; 26; 27; 28; 35; 37; 38; 40; 41.",True
+SEE918284784755,F1,BürgerEnergieGenossenschaft eG,2024-11-29,1.5,1694.9,Nordrhein-Westfalen,Märkischer Kreis,Iserlohn,5962024,58642,,51.370921,7.606212,"Flur 15: 3, 530, 548, 553, 559, 563, 564, 567. Flur 3: 474",True
+SEE931897875351,"PV-Freifläche Hattrop 8,414 MWp",Erneuerbare-Energien-Genossenschaft Hellweg-Sauerland eG,2024-10-25,6.86,8414.64,Nordrhein-Westfalen,Soest,Soest,5974040,59494,,51.573901,8.062181,"Flur 2, Flurstück 30",True
+SEE999597785448,Solarpark Hausdülmen GmbH＆Co.KG,Solarpark Hausdülmen GmbH＆Co.KG,2024-12-20,7.26,9207.7,Nordrhein-Westfalen,Coesfeld,Dülmen,5558016,48249,,51.805481,7.264665,"Flur86: 782, 788, 790, 791, 792. Flur106: 270.",True
+SEE964626672747,Solarpark Soest-Ampen,H2D GbR,2025-03-31,3.5,4029.44,Nordrhein-Westfalen,Soest,Soest,5974040,59494,,51.547046,8.046031,"Flur 3 Flurstück 506,507",True
+SEE979089540878,PV Geseke,rentec Geseke GmbH ＆ Co KG,2025-05-07,1.877,3003.9,Nordrhein-Westfalen,Soest,Geseke,5974020,59590,,51.598719,8.527449,"Flur:25 Flurstück 332, 175",True
+SEE999816594141,FFPV Ahmser Straße,Stadtwerke Bad Salzuflen GmbH,2025-09-01,3.5,3964.8,Nordrhein-Westfalen,Lippe,Bad Salzuflen,5766008,32107,,52.079546,8.676821,"Flur2: 408,410",True
+SEE932411920144,Solarpark Hoschenhof,ENNI Solar GmbH,2025-02-07,4.48,6631.88,Nordrhein-Westfalen,Wesel,Neukirchen-Vluyn,5170028,47506,,51.427826,6.522248,Flur 9: 1578,True
+SEE979920061661,Freiflächenanlage,Lenze Operations GmbH,2025-06-23,3.6,4309.2,Nordrhein-Westfalen,Lippe,Extertal,5766028,32699,,52.06673,9.095806,"Flur 4, Flurstück T.a. 239",True
+SEE990250729199,Solarpark Fröndenberg,Solarpark Fröndenberg GmbH,2025-05-23,13.75,14999.67,Nordrhein-Westfalen,Unna,Fröndenberg,5978012,58730,,51.522495,7.773708,Flur 5 : 235; 137; 138; 139; 140; 141; 238; 198; 194; 200; 49/17; 35; 36; 18; 87; 208; 210; 212; 188; 120,True
+SEE923849348433,242391 Lang ＆ Cie. Ibbenbühren,ENVIRIA Green Energy 1 GmbH ＆ Co. KG,2025-04-09,1.25,1734.3,Nordrhein-Westfalen,Steinfurt,Ibbenbüren,5566028,49477,,52.27957,7.66073,Flur: 73 Flurstück: 231,True
+SEE927717548284,PV-Park Hambach Niederzier,RWE Wind Onshore & PV Deutschland GmbH,2025-08-20,12.038,13918.0,Nordrhein-Westfalen,Düren,Niederzier,5358048,52382,,50.895585,6.473282,"Flur 2: 7, 8, 9, 61, 97, 100, 125
+Flur 7: 5, 25, 31, 32, 33, 48, 57, 63, 64, 65
+Flur 8: 159/124, 161/131, 162/133, 185",True
+SEE959076599409,PV SH01,Zhang Dong,2025-07-31,1.86624,1866.24,Nordrhein-Westfalen,Siegen-Wittgenstein,Siegen,5970040,57080,,50.83035,8.008357,14 108,True
+SEE905263475544,PV Freiflächenanlage,Füchtling Energy GmbH ＆ Co.KG,2025-09-03,8.0,9600.48,Nordrhein-Westfalen,Coesfeld,Ascheberg,5558004,59387,,51.800166,7.634103,"Flur 46: 9, 139",True
